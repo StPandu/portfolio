@@ -8,7 +8,7 @@ export default {
     'I enjoy UI design, JavaScript and software development, and I want to start a career building user-focused digital products.',
     'Alongside full-time study I’ve worked part-time, which taught me to be reliable, organised and good in a team.',
   ],
-  photo: '', // e.g. 'me.jpg' placed in /public
+  photo: 'me.jpg', // e.g. 'me.jpg' placed in /public
   education: [{ school: 'Maynooth University', course: 'BSc Multimedia, Mobile & Web Development', years: '2024 – 2028 (expected)',
     modules: 'Databases, Media Technology and Media Design, User Experience and User Interface, Software Testing, Professional Software Development, Interactive Storytelling, Multimedia Communications, Mobile Application Development' }],
   extras: {
